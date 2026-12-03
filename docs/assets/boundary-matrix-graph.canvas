@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "id": "index",
+      "type": "text",
+      "x": 875,
+      "y": 168,
+      "width": 280,
+      "height": 100,
+      "text": "# Voxel Bench SR-01\nSource snapshot `460d86fb32fbd4345af50e90ee0c146e7937b4a2`"
+    },
+    {
+      "id": "group-ATTESTER",
+      "type": "text",
+      "x": 540,
+      "y": 442.5,
+      "width": 300,
+      "height": 125,
+      "color": "1",
+      "text": "## ATTESTER\n1 matrix rows"
+    },
+    {
+      "id": "case-VX-ATTESTER",
+      "type": "text",
+      "x": 135,
+      "y": 477.5,
+      "width": 400,
+      "height": 115,
+      "color": "1",
+      "text": "### VX-ATTESTER\nPublic claimant -> trusted publication relay\n\nPublication must require the attester and eligible craft provenance.\n\n[Source](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json)"
+    },
+    {
+      "id": "group-AUTHORSHIP",
+      "type": "text",
+      "x": 1170,
+      "y": 442.5,
+      "width": 300,
+      "height": 125,
+      "color": "2",
+      "text": "## AUTHORSHIP\n3 matrix rows"
+    },
+    {
+      "id": "case-VX-DIRECT",
+      "type": "text",
+      "x": 1530,
+      "y": 352.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### VX-DIRECT\nRecipe ID knowledge -> author registration\n\nKnowing an unclaimed ID alone must not authorize an outsider to become its author.\n\n[Source](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-VX-SIGNED",
+      "type": "text",
+      "x": 1530,
+      "y": 477.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### VX-SIGNED\nWallet consent -> recipe provenance\n\nA valid claimant signature must not be treated as proof of recipe ownership.\n\n[Source](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json)"
+    },
+    {
+      "id": "case-VX-RELAY-CONTROL",
+      "type": "text",
+      "x": 1530,
+      "y": 602.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### VX-RELAY-CONTROL\nRelayer identity -> signed author\n\nRelaying a legitimate author's signature must credit that author, not the relayer.\n\n[Source](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json)"
+    }
+  ],
+  "edges": [
+    {
+      "id": "index-group-ATTESTER",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-ATTESTER",
+      "toSide": "top"
+    },
+    {
+      "id": "group-ATTESTER-case-VX-ATTESTER",
+      "fromNode": "group-ATTESTER",
+      "fromSide": "left",
+      "toNode": "case-VX-ATTESTER",
+      "toSide": "left"
+    },
+    {
+      "id": "index-group-AUTHORSHIP",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-AUTHORSHIP",
+      "toSide": "top"
+    },
+    {
+      "id": "group-AUTHORSHIP-case-VX-DIRECT",
+      "fromNode": "group-AUTHORSHIP",
+      "fromSide": "right",
+      "toNode": "case-VX-DIRECT",
+      "toSide": "left"
+    },
+    {
+      "id": "group-AUTHORSHIP-case-VX-SIGNED",
+      "fromNode": "group-AUTHORSHIP",
+      "fromSide": "right",
+      "toNode": "case-VX-SIGNED",
+      "toSide": "left"
+    },
+    {
+      "id": "group-AUTHORSHIP-case-VX-RELAY-CONTROL",
+      "fromNode": "group-AUTHORSHIP",
+      "fromSide": "right",
+      "toNode": "case-VX-RELAY-CONTROL",
+      "toSide": "left"
+    }
+  ]
+}

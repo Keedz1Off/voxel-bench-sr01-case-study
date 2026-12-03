@@ -12,10 +12,23 @@
 
 | Open | What you will find |
 | --- | --- |
+| [Boundary graph](#boundary-graph) | View the indexed checks and download PNG, SVG or editable Canvas files. |
 | [Matrices](#matrices) | Read the authorship rule and the trusted-attester rule. |
 | [Flow](#flow) · [Testing pipeline](#testing-pipeline) | Follow author attribution and the checks on its historical evidence. |
 | [Source index](evidence/source-index.json) | Find the pinned revisions and the recorded upstream test result. |
 | [GitHub Actions](#github-actions) | Check the matrix links against the saved source index. |
+
+## Boundary graph
+
+![Boundary matrix graph](docs/assets/boundary-matrix-graph.png)
+
+The graph organizes 4 matrix rows into 2 groups. Colors identify groups, not outcomes. Gray connections show index membership.
+
+Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.
+
+Download: [PNG](docs/assets/boundary-matrix-graph.png?raw=true) · [SVG](docs/assets/boundary-matrix-graph.svg?raw=true) · [Obsidian Canvas](docs/assets/boundary-matrix-graph.canvas?raw=true) · [JSON source](docs/assets/boundary-matrix-graph.json?raw=true) · [All formats ZIP](docs/assets/boundary-matrix-graph.zip?raw=true)
+
+Layout inspired by [Sera5imSec's boundary matrix graph](https://github.com/Sera5imSec/eks-boundary-matrix-ci/blob/main/docs/assets/boundary-matrix-graph.png).
 
 ## Boundaries, tests and evidence
 
