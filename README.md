@@ -1,5 +1,9 @@
 # Voxel Bench SR-01: claiming someone else's recipe
 
+<!-- matrixbound-navigation -->
+**[Начать с объяснения](GUIDE.md)** · [Читать матрицы без большого JSON](MATRICES.md) · [Основной метод MatrixBound](https://github.com/Keedz1Off/MatrixBound) · [Контекст для ИИ](AI_CONTEXT.md)
+<!-- /matrixbound-navigation -->
+
 **Status:** publicly acknowledged finding, fixed upstream. My documented security contribution to **ETHOnline 2026**.
 
 - **Expected:** only an eligible crafter can register recipe authorship.

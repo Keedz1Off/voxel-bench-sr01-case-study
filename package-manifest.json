@@ -10,20 +10,20 @@
       "sha256": "6cc31c97584568cba11b9ff285c08540145e73005e04e9e7ef60966808263709"
     },
     "matrices/ATTESTER.json": {
-      "bytes": 1935,
-      "sha256": "a0d11badea6aa98b24c6643858386e17a2cc0f5f2dfad714f574830d313c0e77"
+      "bytes": 1901,
+      "sha256": "569a7e767dcd4e7ef54ad6bef736c5825b808776f85811ed9d563ebf3cdfa261"
     },
     "matrices/AUTHORSHIP.json": {
-      "bytes": 4024,
-      "sha256": "c8adefcb4eadd098348e7c0e7469f0eaf6b0f664dc4ab377be2ea8ae52f34629"
+      "bytes": 3951,
+      "sha256": "c33936a89af7b32b3c7403fd018f34c41c4d710486cf77acb638d36157bc6b3f"
     },
     "matrices/boundaries.json": {
       "bytes": 4551,
       "sha256": "caff76bc73abc4b091ef746926d5822972ec7f635e57c15512622ea17cd2c7d7"
     },
     "README.md": {
-      "bytes": 6599,
-      "sha256": "e6d9e0948e626cb687d3dc37775aeb9abeefe3a65132de6ed9b0138e94f09700"
+      "bytes": 6933,
+      "sha256": "d1a311f04383b4eeeaa48b5e1c9b7f38a553c6e2a917ab46498f70770fb096a3"
     },
     "tests/test_recorded_evidence.py": {
       "bytes": 906,
@@ -48,7 +48,32 @@
     "docs/assets/boundary-matrix-graph.zip": {
       "bytes": 68669,
       "sha256": "c175d50afa4baf0dd5960d1ea01bd233dc007bde3fddefb9e12260832651d809"
+    },
+    "GUIDE.md": {
+      "bytes": 3454,
+      "sha256": "34822be9337207b8c5a7eaaef574874076f4685b6ab45518c4b298a682fbd518"
+    },
+    "MATRICES.md": {
+      "bytes": 6950,
+      "sha256": "ba250b2c723cd60fbe7ed842b8b79e859713ae737ef9ab52a3cbb0af12288d87"
+    },
+    "AI_CONTEXT.md": {
+      "bytes": 1354,
+      "sha256": "41196663ffd8365cb75355b8d6c2a0d4ef9cfcc6ba71b53379a2ef8c9dfef991"
+    },
+    "AGENTS.md": {
+      "bytes": 587,
+      "sha256": "06a79a5e038721989842c8230afa6f485e36c54354761d342af5c5c071695766"
+    },
+    "scripts/render_matrix_view.py": {
+      "bytes": 7497,
+      "sha256": "b6ff5ed67501354482d1bae593e4f7cce17add94e2ff8bdd79f23b1618f89bd0"
+    },
+    ".github/workflows/checks.yml": {
+      "bytes": 2812,
+      "sha256": "0441db8063d831a1ec54d00834904bd96735b1ba866afd322cc4d22e2470b02b"
     }
   },
-  "boundary_index": "matrices/boundaries.json"
+  "boundary_index": "matrices/boundaries.json",
+  "documentation_updated": "2026-12-04"
 }
