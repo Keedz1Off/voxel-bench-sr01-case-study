@@ -1,58 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="900" viewBox="0 0 2100 900" role="img" aria-labelledby="title desc">
-<title id="title">Boundary matrix graph</title>
-<desc id="desc">Repository-backed groups and their checks. Colors identify groups, not pass or fail.</desc>
-<rect width="100%" height="100%" fill="#0e1726"/>
-<text x="70" y="42" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">Voxel Bench SR-01 / Boundary graph</text>
-<text x="73" y="110" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">2 groups  /  4 matrix rows  /  source 460d86fb32</text>
-<circle cx="1015" cy="213" r="12" fill="#8da0bd" stroke="#8da0bd" stroke-width="2"/>
-<text x="1015" y="170" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">SOURCE INDEX</text>
-<path d="M 1015 213 Q 817.5 360.25 690 507.5" fill="none" stroke="#526681" stroke-width="2"/>
-<path d="M 1015 213 Q 1202.5 360.25 1320 507.5" fill="none" stroke="#526681" stroke-width="2"/>
-<path d="M 690 507.5 Q 345.0 507.5 110 507.5" fill="none" stroke="#60c9eb" stroke-width="1"/>
-<path d="M 1320 507.5 Q 1467.5 445.0 1505 382.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
-<path d="M 1320 507.5 Q 1467.5 507.5 1505 507.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
-<path d="M 1320 507.5 Q 1467.5 570.0 1505 632.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
-<circle cx="690" cy="507.5" r="30" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
-<circle cx="690" cy="507.5" r="9" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
-<text x="690" y="429.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">ATTESTER</text>
-<text x="690" y="552.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">1 checks</text>
-<circle cx="110" cy="507.5" r="11" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
-<circle cx="110" cy="507.5" r="4" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json">
-<text x="136" y="479.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">VX-ATTESTER</text>
-</a>
-<a href="https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json">
-<text x="136" y="511.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Public claimant -&gt; trusted publication relay</text>
-</a>
-<circle cx="1320" cy="507.5" r="30" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1320" cy="507.5" r="9" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<text x="1320" y="429.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">AUTHORSHIP</text>
-<text x="1320" y="552.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">3 checks</text>
-<circle cx="1505" cy="382.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1505" cy="382.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json">
-<text x="1531" y="354.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">VX-DIRECT</text>
-</a>
-<a href="https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json">
-<text x="1531" y="386.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Recipe ID knowledge -&gt; author registration</text>
-</a>
-<circle cx="1505" cy="507.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1505" cy="507.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json">
-<text x="1531" y="479.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">VX-SIGNED</text>
-</a>
-<a href="https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json">
-<text x="1531" y="511.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Wallet consent -&gt; recipe provenance</text>
-</a>
-<circle cx="1505" cy="632.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
-<circle cx="1505" cy="632.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
-<a href="https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json">
-<text x="1531" y="604.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">VX-RELAY-CONTROL</text>
-</a>
-<a href="https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json">
-<text x="1531" y="636.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Relayer identity -&gt; signed author</text>
-</a>
-<path d="M 70 747 Q 1050.0 747.0 2030 747" fill="none" stroke="#526681" stroke-width="1"/>
-<text x="73" y="765" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Large nodes: groups. Small nodes: indexed checks. Colors identify groups, not pass or fail.</text>
-<text x="73" y="802" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="2080" height="1250" viewBox="0 0 2080 1250" role="img"><title>Boundary rules and normal/negative scenarios</title>
+<rect x="0" y="0" width="2080" height="1250" rx="18" fill="#081321"/>
+<text x="45" y="66" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="38" font-weight="700" fill="#edf4ff">Voxel Bench SR-01 / Правила и сценарии</text>
+<text x="45" y="109" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="24" font-weight="400" fill="#edf4ff">2 раздела · 4 правил · 8 веток представления (не число выполненных тестов)</text>
+<circle cx="58" cy="149" r="7" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="80" y="153" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#edf4ff">Обычный сценарий</text>
+<circle cx="430" cy="149" r="7" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
+<text x="450" y="153" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#edf4ff">Отрицательный сценарий</text>
+<text x="950" y="153" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#a8bbce">Пунктир = ПЛАН. Результат — отдельная подпись.</text>
+<rect x="40" y="220" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="64" y="255" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">ATTESTER</text>
+<text x="64" y="293" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Publication must require the attester and eligible craft provenance.</text>
+<circle cx="96" cy="440" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="66" y="499" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">VX-ATTESTER</text>
+<text x="66" y="553" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Upstream implemented the</text>
+<text x="66" y="576" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">attester boundary and records</text>
+<text x="66" y="599" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">SR-01 closed; retained suit…</text>
+<path d="M120 440 L390 397" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="390" cy="397" r="8" fill="#0d1d2e" stroke="#53d9b0" stroke-width="3"/>
+<text x="415" y="395" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="415" y="429" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Разрешённая публикация через attester</text>
+<text x="415" y="480" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
+<path d="M120 440 L390 530" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="390" cy="530" r="8" fill="#0d1d2e" stroke="#ef83ae" stroke-width="3"/>
+<text x="415" y="528" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="415" y="562" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Публикация в обход attester</text>
+<text x="415" y="613" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
+<rect x="1040" y="220" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="1064" y="255" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">AUTHORSHIP</text>
+<text x="1064" y="293" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Knowing an unclaimed ID alone must not authorize an outsider to become its</text>
+<text x="1064" y="321" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">author.</text>
+<circle cx="1096" cy="440" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="1066" y="499" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">VX-DIRECT</text>
+<text x="1066" y="553" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Preserved direct-path PoC</text>
+<text x="1066" y="576" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">passed, demonstrating the</text>
+<text x="1066" y="599" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">original capture.</text>
+<path d="M1120 440 L1390 397" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="1390" cy="397" r="8" fill="#0d1d2e" stroke="#53d9b0" stroke-width="3"/>
+<text x="1415" y="395" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="1415" y="429" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Создатель публикует собственный рецепт</text>
+<text x="1415" y="480" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
+<path d="M1120 440 L1390 530" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="1390" cy="530" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
+<text x="1415" y="528" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ЗАПИСАНО</text>
+<text x="1415" y="562" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Наблюдатель первым регистрирует чужой</text>
+<text x="1415" y="590" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">recipe ID</text>
+<text x="1415" y="613" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
+<rect x="40" y="660" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="64" y="695" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">AUTHORSHIP</text>
+<text x="64" y="733" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">A valid claimant signature must not be treated as proof of recipe ownership.</text>
+<circle cx="96" cy="880" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="66" y="939" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">VX-SIGNED</text>
+<text x="66" y="993" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Original source accepts valid</text>
+<text x="66" y="1016" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">self-signature without</text>
+<text x="66" y="1039" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">provenance; fixed route…</text>
+<path d="M120 880 L390 837" fill="none" stroke="#53d9b0" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="390" cy="837" r="8" fill="#0d1d2e" stroke="#53d9b0" stroke-width="3"/>
+<text x="415" y="835" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="415" y="869" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Подпись создателя с проверенным</text>
+<text x="415" y="897" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">происхождением</text>
+<text x="415" y="920" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
+<path d="M120 880 L390 970" fill="none" stroke="#ef83ae" stroke-width="2"/>
+<circle cx="390" cy="970" r="8" fill="#ef83ae" stroke="#ef83ae" stroke-width="3"/>
+<text x="415" y="968" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">АНАЛИЗ</text>
+<text x="415" y="1002" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Собственная подпись претендента на чужой ID</text>
+<text x="415" y="1053" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
+<rect x="1040" y="660" width="970" height="410" rx="18" fill="#0d1d2e" stroke="#456079"/>
+<text x="1064" y="695" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="19" font-weight="400" fill="#a8bbce">AUTHORSHIP</text>
+<text x="1064" y="733" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Relaying a legitimate author&#x27;s signature must credit that author, not the</text>
+<text x="1064" y="761" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">relayer.</text>
+<circle cx="1096" cy="880" r="22" fill="#081321" stroke="#bbccdf" stroke-width="3"/>
+<text x="1066" y="939" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#edf4ff">VX-RELAY-CONTROL</text>
+<text x="1066" y="993" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#a8bbce">Control passed.</text>
+<path d="M1120 880 L1390 837" fill="none" stroke="#53d9b0" stroke-width="2"/>
+<circle cx="1390" cy="837" r="8" fill="#53d9b0" stroke="#53d9b0" stroke-width="3"/>
+<text x="1415" y="835" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#53d9b0">ЗАПИСАНО</text>
+<text x="1415" y="869" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Relay подписи автора сохраняет авторство</text>
+<text x="1415" y="920" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Штатная операция выполняется с соблюдение…</text>
+<path d="M1120 880 L1390 970" fill="none" stroke="#ef83ae" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="1390" cy="970" r="8" fill="#0d1d2e" stroke="#ef83ae" stroke-width="3"/>
+<text x="1415" y="968" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#ef83ae">ПЛАН · НЕ ПРОВЕРЕНО</text>
+<text x="1415" y="1002" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#edf4ff">Попытка relay присвоить чужое авторство</text>
+<text x="1415" y="1053" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#a8bbce">Ожидаем: Правило сохраняется; запрещённый эффект н…</text>
+<text x="45" y="1183" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="23" font-weight="400" fill="#edf4ff">Зелёный / розовый = тип сценария. Цвет не означает PASS / FAIL. Исторические результаты не запускались заново.</text>
+<text x="45" y="1219" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#a8bbce">Полный текст, источники и ограничения: GRAPH.md · Перемещаемые узлы: Obsidian Canvas.</text>
 </svg>

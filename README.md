@@ -26,7 +26,7 @@
 
 ![Boundary matrix graph](docs/assets/boundary-matrix-graph.png)
 
-The graph organizes 4 matrix rows into 2 groups. Colors identify groups, not outcomes. Gray connections show index membership.
+Green branches are normal scenarios; pink branches are negative scenarios. Colors encode scenario kind, not pass/fail. Dashed / PLANNED branches have no confirmed execution. Outcomes and evidence states are written separately. Sections remain labeled; edges show membership, not runtime calls.
 
 Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.
 
@@ -119,3 +119,13 @@ Read each row as: **invariant → scenario → oracle → observation → status
 [Detailed report and source references](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/tree/8ed2b57c5e51dd266fcb24844027444c86b06186) are preserved in the pinned evidence snapshot. Matrix links open the exact supporting records.
 
 Voxel Bench SR-01; original and fixed source snapshots with historical local records. Independent, AI-assisted work. [File inventory](package-manifest.json).
+
+<!-- scenario-graph-guide -->
+## Как читать обновлённый граф
+
+Зелёный — обычный сценарий; розовый — отрицательный. Цвет обозначает тип сценария, а не результат. Пунктир / ПЛАН — запуск не подтверждён. Результат и вид подтверждения указаны отдельно; ссылки ведут к исходным строкам и evidence.
+
+[Полный разбор правил и сценариев](GRAPH.md). В Obsidian открой скачанный `.canvas`: узлы можно перемещать без плагинов.
+
+The view may include planned counterparts. Two branches per card do not mean two executed tests; original row counts, measurements and CI scope are unchanged.
+<!-- /scenario-graph-guide -->

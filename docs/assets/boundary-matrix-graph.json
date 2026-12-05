@@ -1,17 +1,17 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "repository": "Keedz1Off/voxel-bench-sr01-case-study",
   "source_commit": "460d86fb32fbd4345af50e90ee0c146e7937b4a2",
   "title": "Voxel Bench SR-01",
   "kind": "matrix rows",
   "scope": "Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.",
-  "group_count": 2,
-  "node_count": 4,
-  "legend": "Group colors do not encode pass/fail. Connections represent index membership, not runtime calls.",
+  "view": "rule_scenarios",
+  "presentation_updated": "2026-12-05",
+  "repository_url": "https://github.com/Keedz1Off/voxel-bench-sr01-case-study",
+  "legend": "Green = normal scenario; pink = negative scenario. Kind is independent of outcome. Dashed = planned/not executed. Gray containers = sections.",
   "groups": [
     {
       "id": "ATTESTER",
-      "color": "#60c9eb",
       "nodes": [
         {
           "id": "VX-ATTESTER",
@@ -40,13 +40,33 @@
             ],
             "limits": "The attester remains trusted; current deployment and full app exploit chain were not revalidated.",
             "matrix": "matrices/ATTESTER.json"
-          }
+          },
+          "rule": "Publication must require the attester and eligible craft provenance.",
+          "outcome": "Upstream implemented the attester boundary and records SR-01 closed; retained suite records 64 passes.",
+          "limits": "The attester remains trusted; current deployment and full app exploit chain were not revalidated.",
+          "scenarios": [
+            {
+              "id": "VX-ATTESTER-N",
+              "kind": "normal",
+              "label": "Разрешённая публикация через attester",
+              "state": "planned",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "not_run"
+            },
+            {
+              "id": "VX-ATTESTER-X",
+              "kind": "negative",
+              "label": "Публикация в обход attester",
+              "state": "planned",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "not_run"
+            }
+          ]
         }
       ]
     },
     {
       "id": "AUTHORSHIP",
-      "color": "#76e5b6",
       "nodes": [
         {
           "id": "VX-DIRECT",
@@ -75,7 +95,40 @@
             ],
             "limits": "Favorable ordering needed; no reliable mempool race, production loss or fresh execution here.",
             "matrix": "matrices/AUTHORSHIP.json"
-          }
+          },
+          "rule": "Knowing an unclaimed ID alone must not authorize an outsider to become its author.",
+          "outcome": "Preserved direct-path PoC passed, demonstrating the original capture.",
+          "limits": "Favorable ordering needed; no reliable mempool race, production loss or fresh execution here.",
+          "scenarios": [
+            {
+              "id": "VX-DIRECT-N",
+              "kind": "normal",
+              "label": "Создатель публикует собственный рецепт",
+              "state": "planned",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "not_run"
+            },
+            {
+              "id": "VX-DIRECT-X",
+              "kind": "negative",
+              "label": "Наблюдатель первым регистрирует чужой recipe ID",
+              "state": "recorded",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/8ed2b57c5e51dd266fcb24844027444c86b06186/CASE-STUDY.md"
+                },
+                {
+                  "url": "https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/8ed2b57c5e51dd266fcb24844027444c86b06186/SOURCES.json"
+                },
+                {
+                  "url": "https://github.com/ETH-GLOBAL-ONLINE/voxel-bench/blob/2734fc4e31a6763986a62d5bdf2704e770c1c71d/contracts/audit/evidence/historical-sr01-poc.log"
+                }
+              ],
+              "result_note": "См. записанный результат правила и исходные ограничения: Preserved direct-path PoC passed, demonstrating the original capture."
+            }
+          ]
         },
         {
           "id": "VX-SIGNED",
@@ -101,7 +154,37 @@
             ],
             "limits": "The original preserved PoC log does not execute this self-signed attack variant.",
             "matrix": "matrices/AUTHORSHIP.json"
-          }
+          },
+          "rule": "A valid claimant signature must not be treated as proof of recipe ownership.",
+          "outcome": "Original source accepts valid self-signature without provenance; fixed routes require the attester.",
+          "limits": "The original preserved PoC log does not execute this self-signed attack variant.",
+          "scenarios": [
+            {
+              "id": "VX-SIGNED-N",
+              "kind": "normal",
+              "label": "Подпись создателя с проверенным происхождением",
+              "state": "planned",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "not_run"
+            },
+            {
+              "id": "VX-SIGNED-X",
+              "kind": "negative",
+              "label": "Собственная подпись претендента на чужой ID",
+              "state": "source_review",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/8ed2b57c5e51dd266fcb24844027444c86b06186/CASE-STUDY.md"
+                },
+                {
+                  "url": "https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/8ed2b57c5e51dd266fcb24844027444c86b06186/SOURCES.json"
+                }
+              ],
+              "result_note": "См. записанный результат правила и исходные ограничения: Original source accepts valid self-signature without provenance; fixed routes require the attester."
+            }
+          ]
         },
         {
           "id": "VX-RELAY-CONTROL",
@@ -127,9 +210,42 @@
             ],
             "limits": "A valid relay is distinct from an attacker's independent first claim.",
             "matrix": "matrices/AUTHORSHIP.json"
-          }
+          },
+          "rule": "Relaying a legitimate author's signature must credit that author, not the relayer.",
+          "outcome": "Control passed.",
+          "limits": "A valid relay is distinct from an attacker's independent first claim.",
+          "scenarios": [
+            {
+              "id": "VX-RELAY-CONTROL-N",
+              "kind": "normal",
+              "label": "Relay подписи автора сохраняет авторство",
+              "state": "recorded",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/8ed2b57c5e51dd266fcb24844027444c86b06186/CASE-STUDY.md"
+                },
+                {
+                  "url": "https://github.com/ETH-GLOBAL-ONLINE/voxel-bench/blob/2734fc4e31a6763986a62d5bdf2704e770c1c71d/contracts/audit/evidence/historical-sr01-poc.log"
+                }
+              ],
+              "result_note": "См. записанный результат правила и исходные ограничения: Control passed."
+            },
+            {
+              "id": "VX-RELAY-CONTROL-X",
+              "kind": "negative",
+              "label": "Попытка relay присвоить чужое авторство",
+              "state": "planned",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "not_run"
+            }
+          ]
         }
       ]
     }
-  ]
+  ],
+  "catalog_sha256": "e49eeb4bcd973a7a14090f988e3b7cfc631bae7953ce01ae95ec00d669193c6e",
+  "rule_count": 4,
+  "scenario_view_count": 8
 }

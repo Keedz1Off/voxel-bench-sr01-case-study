@@ -1,117 +1,221 @@
 {
   "nodes": [
     {
-      "id": "index",
+      "id": "ba29297b6c4f8486",
       "type": "text",
-      "x": 875,
-      "y": 168,
-      "width": 280,
-      "height": 100,
-      "text": "# Voxel Bench SR-01\nSource snapshot `460d86fb32fbd4345af50e90ee0c146e7937b4a2`"
+      "x": 0,
+      "y": -390,
+      "width": 1680,
+      "height": 320,
+      "text": "# Voxel Bench SR-01\n\nРаздел → правило → сценарии.\n\n🟢 Обычный сценарий: допустимое действие или штатная работа.\n🩷 Отрицательный: запрещённый ввод, конфликт, отказ или прерывание.\nЦвет — ТИП сценария. Результат и вид подтверждения указаны текстом.\nПЛАН — сценарий предложен, но запуск не подтверждён. ТЕСТ В КОДЕ — наличие теста, не новый запуск.\nКарточки можно двигать; линии показывают принадлежность, а не порядок исполнения."
     },
     {
-      "id": "group-ATTESTER",
+      "id": "a59adcaeba051f9a",
       "type": "text",
-      "x": 540,
-      "y": 442.5,
-      "width": 300,
-      "height": 125,
-      "color": "1",
-      "text": "## ATTESTER\n1 matrix rows"
+      "x": 20,
+      "y": 180,
+      "width": 510,
+      "height": 420,
+      "text": "## VX-ATTESTER\n\nPublication must require the attester and eligible craft provenance.\n\n**Результат / запись:**\nUpstream implemented the attester boundary and records SR-01 closed; retained suite records 64 passes.\n\n[Исходная строка](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json)"
     },
     {
-      "id": "case-VX-ATTESTER",
+      "id": "2bf8657459b2148b",
       "type": "text",
-      "x": 135,
-      "y": 477.5,
-      "width": 400,
-      "height": 115,
-      "color": "1",
-      "text": "### VX-ATTESTER\nPublic claimant -> trusted publication relay\n\nPublication must require the attester and eligible craft provenance.\n\n[Source](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json)"
+      "x": 650,
+      "y": 70,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nРазрешённая публикация через attester\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#53d9b0"
     },
     {
-      "id": "group-AUTHORSHIP",
+      "id": "6a153ce95323b63e",
       "type": "text",
-      "x": 1170,
-      "y": 442.5,
-      "width": 300,
-      "height": 125,
-      "color": "2",
-      "text": "## AUTHORSHIP\n3 matrix rows"
+      "x": 650,
+      "y": 410,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nПубликация в обход attester\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#ef83ae"
     },
     {
-      "id": "case-VX-DIRECT",
-      "type": "text",
-      "x": 1530,
-      "y": 352.5,
-      "width": 455,
-      "height": 115,
-      "color": "2",
-      "text": "### VX-DIRECT\nRecipe ID knowledge -> author registration\n\nKnowing an unclaimed ID alone must not authorize an outsider to become its author.\n\n[Source](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json)"
+      "id": "c06066ebb7db781d",
+      "type": "group",
+      "x": -30,
+      "y": -15,
+      "width": 3370,
+      "height": 770,
+      "label": "ATTESTER"
     },
     {
-      "id": "case-VX-SIGNED",
+      "id": "47583af4a8fa847d",
       "type": "text",
-      "x": 1530,
-      "y": 477.5,
-      "width": 455,
-      "height": 115,
-      "color": "2",
-      "text": "### VX-SIGNED\nWallet consent -> recipe provenance\n\nA valid claimant signature must not be treated as proof of recipe ownership.\n\n[Source](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json)"
+      "x": 20,
+      "y": 1020,
+      "width": 510,
+      "height": 420,
+      "text": "## VX-DIRECT\n\nKnowing an unclaimed ID alone must not authorize an outsider to become its author.\n\n**Результат / запись:**\nPreserved direct-path PoC passed, demonstrating the original capture.\n\n[Исходная строка](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json)"
     },
     {
-      "id": "case-VX-RELAY-CONTROL",
+      "id": "0df13c565e50fdad",
       "type": "text",
-      "x": 1530,
-      "y": 602.5,
-      "width": 455,
-      "height": 115,
-      "color": "2",
-      "text": "### VX-RELAY-CONTROL\nRelayer identity -> signed author\n\nRelaying a legitimate author's signature must credit that author, not the relayer.\n\n[Source](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json)"
+      "x": 650,
+      "y": 910,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nСоздатель публикует собственный рецепт\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "bd77cd32225ea842",
+      "type": "text",
+      "x": 650,
+      "y": 1250,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ЗАПИСАНО**\n\nНаблюдатель первым регистрирует чужой recipe ID\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** См. записанный результат правила и исходные ограничения: Preserved direct-path PoC passed, demonstrating the original capture.\n\n[Подтверждающая запись](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/8ed2b57c5e51dd266fcb24844027444c86b06186/CASE-STUDY.md)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/8ed2b57c5e51dd266fcb24844027444c86b06186/SOURCES.json)\n\n[Подтверждающая запись](https://github.com/ETH-GLOBAL-ONLINE/voxel-bench/blob/2734fc4e31a6763986a62d5bdf2704e770c1c71d/contracts/audit/evidence/historical-sr01-poc.log)",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "89949519868b9708",
+      "type": "text",
+      "x": 1740,
+      "y": 1020,
+      "width": 510,
+      "height": 420,
+      "text": "## VX-SIGNED\n\nA valid claimant signature must not be treated as proof of recipe ownership.\n\n**Результат / запись:**\nOriginal source accepts valid self-signature without provenance; fixed routes require the attester.\n\n[Исходная строка](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json)"
+    },
+    {
+      "id": "1d4aff9fbb92d7ff",
+      "type": "text",
+      "x": 2370,
+      "y": 910,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nПодпись создателя с проверенным происхождением\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "05db131120626ac0",
+      "type": "text",
+      "x": 2370,
+      "y": 1250,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**АНАЛИЗ**\n\nСобственная подпись претендента на чужой ID\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** См. записанный результат правила и исходные ограничения: Original source accepts valid self-signature without provenance; fixed routes require the attester.\n\n[Подтверждающая запись](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/8ed2b57c5e51dd266fcb24844027444c86b06186/CASE-STUDY.md)\n\n[Подтверждающая запись](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/8ed2b57c5e51dd266fcb24844027444c86b06186/SOURCES.json)",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "76363fb956ea6862",
+      "type": "text",
+      "x": 20,
+      "y": 1760,
+      "width": 510,
+      "height": 420,
+      "text": "## VX-RELAY-CONTROL\n\nRelaying a legitimate author's signature must credit that author, not the relayer.\n\n**Результат / запись:**\nControl passed.\n\n[Исходная строка](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/460d86fb32fbd4345af50e90ee0c146e7937b4a2/matrices/boundaries.json)"
+    },
+    {
+      "id": "376a0e323ca71b65",
+      "type": "text",
+      "x": 650,
+      "y": 1650,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ЗАПИСАНО**\n\nRelay подписи автора сохраняет авторство\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** См. записанный результат правила и исходные ограничения: Control passed.\n\n[Подтверждающая запись](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/8ed2b57c5e51dd266fcb24844027444c86b06186/CASE-STUDY.md)\n\n[Подтверждающая запись](https://github.com/ETH-GLOBAL-ONLINE/voxel-bench/blob/2734fc4e31a6763986a62d5bdf2704e770c1c71d/contracts/audit/evidence/historical-sr01-poc.log)",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "25509ccde70a4188",
+      "type": "text",
+      "x": 650,
+      "y": 1990,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nПопытка relay присвоить чужое авторство\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "9e9ce59f52361fe0",
+      "type": "group",
+      "x": -30,
+      "y": 825,
+      "width": 3370,
+      "height": 1510,
+      "label": "AUTHORSHIP"
     }
   ],
   "edges": [
     {
-      "id": "index-group-ATTESTER",
-      "fromNode": "index",
-      "fromSide": "bottom",
-      "toNode": "group-ATTESTER",
-      "toSide": "top"
-    },
-    {
-      "id": "group-ATTESTER-case-VX-ATTESTER",
-      "fromNode": "group-ATTESTER",
-      "fromSide": "left",
-      "toNode": "case-VX-ATTESTER",
-      "toSide": "left"
-    },
-    {
-      "id": "index-group-AUTHORSHIP",
-      "fromNode": "index",
-      "fromSide": "bottom",
-      "toNode": "group-AUTHORSHIP",
-      "toSide": "top"
-    },
-    {
-      "id": "group-AUTHORSHIP-case-VX-DIRECT",
-      "fromNode": "group-AUTHORSHIP",
+      "id": "b54e5871275232c1",
+      "fromNode": "a59adcaeba051f9a",
       "fromSide": "right",
-      "toNode": "case-VX-DIRECT",
-      "toSide": "left"
+      "toNode": "2bf8657459b2148b",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
     },
     {
-      "id": "group-AUTHORSHIP-case-VX-SIGNED",
-      "fromNode": "group-AUTHORSHIP",
+      "id": "007ef19da4392d37",
+      "fromNode": "a59adcaeba051f9a",
       "fromSide": "right",
-      "toNode": "case-VX-SIGNED",
-      "toSide": "left"
+      "toNode": "6a153ce95323b63e",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
     },
     {
-      "id": "group-AUTHORSHIP-case-VX-RELAY-CONTROL",
-      "fromNode": "group-AUTHORSHIP",
+      "id": "1b3b9b00b02bf544",
+      "fromNode": "47583af4a8fa847d",
       "fromSide": "right",
-      "toNode": "case-VX-RELAY-CONTROL",
-      "toSide": "left"
+      "toNode": "0df13c565e50fdad",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "9c3ef203f23c72b8",
+      "fromNode": "47583af4a8fa847d",
+      "fromSide": "right",
+      "toNode": "bd77cd32225ea842",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "394ed38698fd1d0c",
+      "fromNode": "89949519868b9708",
+      "fromSide": "right",
+      "toNode": "1d4aff9fbb92d7ff",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "33774bf4695b3e2e",
+      "fromNode": "89949519868b9708",
+      "fromSide": "right",
+      "toNode": "05db131120626ac0",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "c688a433ccc60e56",
+      "fromNode": "76363fb956ea6862",
+      "fromSide": "right",
+      "toNode": "376a0e323ca71b65",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "232b0311d89a0028",
+      "fromNode": "76363fb956ea6862",
+      "fromSide": "right",
+      "toNode": "25509ccde70a4188",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
     }
   ]
 }
