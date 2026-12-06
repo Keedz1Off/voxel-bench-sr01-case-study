@@ -6,9 +6,9 @@
   "kind": "matrix rows",
   "scope": "Recorded scope only. Follow source rows for evidence, observed outcomes and limitations.",
   "view": "rule_scenarios",
-  "presentation_updated": "2026-12-05",
+  "presentation_updated": "2026-12-06",
   "repository_url": "https://github.com/Keedz1Off/voxel-bench-sr01-case-study",
-  "legend": "Green = normal scenario; pink = negative scenario. Kind is independent of outcome. Dashed = planned/not executed. Gray containers = sections.",
+  "legend": "Green = normal scenario; pink = negative scenario. Kind is independent of outcome. Dashed = planned/unconfirmed. Thin links group related catalog entries.",
   "groups": [
     {
       "id": "ATTESTER",
@@ -48,17 +48,17 @@
             {
               "id": "VX-ATTESTER-N",
               "kind": "normal",
-              "label": "Разрешённая публикация через attester",
+              "label": "Allowed publication through the attester",
               "state": "planned",
-              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "expected": "Normal operation follows the rule.",
               "result": "not_run"
             },
             {
               "id": "VX-ATTESTER-X",
               "kind": "negative",
-              "label": "Публикация в обход attester",
+              "label": "Publication bypassing the attester",
               "state": "planned",
-              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "expected": "The rule holds; no forbidden effect occurs.",
               "result": "not_run"
             }
           ]
@@ -103,17 +103,17 @@
             {
               "id": "VX-DIRECT-N",
               "kind": "normal",
-              "label": "Создатель публикует собственный рецепт",
+              "label": "Creator publishes their own recipe",
               "state": "planned",
-              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "expected": "Normal operation follows the rule.",
               "result": "not_run"
             },
             {
               "id": "VX-DIRECT-X",
               "kind": "negative",
-              "label": "Наблюдатель первым регистрирует чужой recipe ID",
+              "label": "Observer registers another creator's recipe ID first",
               "state": "recorded",
-              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "expected": "The rule holds; no forbidden effect occurs.",
               "result": "see_source_record",
               "evidence": [
                 {
@@ -126,7 +126,7 @@
                   "url": "https://github.com/ETH-GLOBAL-ONLINE/voxel-bench/blob/2734fc4e31a6763986a62d5bdf2704e770c1c71d/contracts/audit/evidence/historical-sr01-poc.log"
                 }
               ],
-              "result_note": "См. записанный результат правила и исходные ограничения: Preserved direct-path PoC passed, demonstrating the original capture."
+              "result_note": "Recorded result (see source limits): Preserved direct-path PoC passed, demonstrating the original capture."
             }
           ]
         },
@@ -162,17 +162,17 @@
             {
               "id": "VX-SIGNED-N",
               "kind": "normal",
-              "label": "Подпись создателя с проверенным происхождением",
+              "label": "Creator signature with verified provenance",
               "state": "planned",
-              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "expected": "Normal operation follows the rule.",
               "result": "not_run"
             },
             {
               "id": "VX-SIGNED-X",
               "kind": "negative",
-              "label": "Собственная подпись претендента на чужой ID",
+              "label": "Claimant's own signature for someone else's ID",
               "state": "source_review",
-              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "expected": "The rule holds; no forbidden effect occurs.",
               "result": "see_source_record",
               "evidence": [
                 {
@@ -182,7 +182,7 @@
                   "url": "https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/8ed2b57c5e51dd266fcb24844027444c86b06186/SOURCES.json"
                 }
               ],
-              "result_note": "См. записанный результат правила и исходные ограничения: Original source accepts valid self-signature without provenance; fixed routes require the attester."
+              "result_note": "Recorded result (see source limits): Original source accepts valid self-signature without provenance; fixed routes require the attester."
             }
           ]
         },
@@ -218,9 +218,9 @@
             {
               "id": "VX-RELAY-CONTROL-N",
               "kind": "normal",
-              "label": "Relay подписи автора сохраняет авторство",
+              "label": "Relayed creator signature preserves authorship",
               "state": "recorded",
-              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "expected": "Normal operation follows the rule.",
               "result": "see_source_record",
               "evidence": [
                 {
@@ -230,14 +230,14 @@
                   "url": "https://github.com/ETH-GLOBAL-ONLINE/voxel-bench/blob/2734fc4e31a6763986a62d5bdf2704e770c1c71d/contracts/audit/evidence/historical-sr01-poc.log"
                 }
               ],
-              "result_note": "См. записанный результат правила и исходные ограничения: Control passed."
+              "result_note": "Recorded result (see source limits): Control passed."
             },
             {
               "id": "VX-RELAY-CONTROL-X",
               "kind": "negative",
-              "label": "Попытка relay присвоить чужое авторство",
+              "label": "Relay attempts to claim another creator's authorship",
               "state": "planned",
-              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "expected": "The rule holds; no forbidden effect occurs.",
               "result": "not_run"
             }
           ]
@@ -245,7 +245,8 @@
       ]
     }
   ],
-  "catalog_sha256": "e49eeb4bcd973a7a14090f988e3b7cfc631bae7953ce01ae95ec00d669193c6e",
+  "presentation_language": "en",
+  "catalog_sha256": "b67fbed8ae323130a734f1bb805a677fd8fd020bc2e17f1ab125370d485d84c4",
   "rule_count": 4,
   "scenario_view_count": 8
 }
